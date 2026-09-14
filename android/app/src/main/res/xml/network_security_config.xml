@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  just_audio's LockCachingAudioSource (used by MusicPlayerController to
+  cache streamed tracks to disk) proxies playback through a local HTTP
+  server on 127.0.0.1. Android blocks cleartext (non-HTTPS) traffic
+  app-wide by default, which also blocks that loopback proxy — this
+  carves out an exception for localhost only, everything else still
+  requires HTTPS.
+-->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">127.0.0.1</domain>
+    </domain-config>
+</network-security-config>

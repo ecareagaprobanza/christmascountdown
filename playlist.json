@@ -1,0 +1,65 @@
+[
+  {
+    "id": "12-days-of-chrismas",
+    "title": "12 Days Of Chrismas",
+    "artist": "Christmas Jigles",
+    "streamUrl": "https://enekokareaga.com/christmascountdown/12DaysOfChrismas.mp3",
+    "isPremium": false
+  },
+  {
+    "id": "frosty-the-snowman",
+    "title": "Frosty The Snowman",
+    "artist": "Christmas Jigles",
+    "streamUrl": "https://enekokareaga.com/christmascountdown/frostyTheSnowman-1.mp3",
+    "isPremium": false
+  },
+  {
+    "id": "jingle-bell-rocks",
+    "title": "Jingle Bell Rocks",
+    "artist": "Christmas Jigles",
+    "streamUrl": "https://enekokareaga.com/christmascountdown/jingleBellRocks.mp3",
+    "isPremium": false
+  },
+  {
+    "id": "joy-to-the-world",
+    "title": "Joy To The World",
+    "artist": "Christmas Jigles",
+    "streamUrl": "https://enekokareaga.com/christmascountdown/joyToTheWorld.mp3",
+    "isPremium": false
+  },
+  {
+    "id": "must-be-santa",
+    "title": "Must Be Santa",
+    "artist": "Christmas Jigles",
+    "streamUrl": "https://enekokareaga.com/christmascountdown/mustBeSanta.mp3",
+    "isPremium": false
+  },
+  {
+    "id": "oh-christmas-tree",
+    "title": "Oh Christmas Tree",
+    "artist": "Christmas Jigles",
+    "streamUrl": "https://enekokareaga.com/christmascountdown/ohChristmasTree.mp3",
+    "isPremium": false
+  },
+  {
+    "id": "santa-clause-is-coming-to-town",
+    "title": "Santa Clause Is Coming To Town",
+    "artist": "Christmas Jigles",
+    "streamUrl": "https://enekokareaga.com/christmascountdown/santaClauseIsComingToTown.mp3",
+    "isPremium": false
+  },
+  {
+    "id": "we-wish-you-a-merry-christmas",
+    "title": "We Wish You A Merry Christmas",
+    "artist": "Christmas Jigles",
+    "streamUrl": "https://enekokareaga.com/christmascountdown/weWishYouAMerryChristmas.mp3",
+    "isPremium": false
+  },
+  {
+    "id": "when-santa-got-stuck-up-the-chimney",
+    "title": "When Santa Got Stuck Up The Chimney",
+    "artist": "Christmas Jigles",
+    "streamUrl": "https://enekokareaga.com/christmascountdown/whenSantaGotStuckUpTheChimney.mp3",
+    "isPremium": false
+  }
+]

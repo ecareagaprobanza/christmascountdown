@@ -1,0 +1,227 @@
+{
+  "@@locale": "en",
+  "appTitle": "Christmas Countdown",
+  "@appTitle": {"description": "App name, shown as the logo lockup on the Main Countdown screen"},
+
+  "christmasDay": "Christmas Day",
+  "christmasEve": "Christmas Eve",
+  "untilChristmasDay": "Until Christmas Day",
+  "untilChristmasEve": "Until Christmas Eve",
+  "daysUntilChristmasYear": "Days until Christmas {year}",
+  "@daysUntilChristmasYear": {
+    "placeholders": {
+      "year": {"type": "int"}
+    }
+  },
+  "daysUntilChristmasEveYear": "Days until Christmas Eve {year}",
+  "@daysUntilChristmasEveYear": {
+    "placeholders": {
+      "year": {"type": "int"}
+    }
+  },
+
+  "daysLabel": "DAYS",
+  "hoursLabel": "HRS",
+  "minutesLabel": "MIN",
+  "secondsLabel": "SEC",
+
+  "adventCalendarTitle": "Advent Calendar",
+  "adventTodayReady": "Today's door is waiting for you",
+  "adventOpensDec1": "Opens December 1st",
+  "adventProgress": "{opened}/{total} {opened, plural, one{day} other{days}} unlocked",
+  "@adventProgress": {
+    "placeholders": {
+      "opened": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "adventDayTitle": "Day {day}",
+  "@adventDayTitle": {
+    "placeholders": {
+      "day": {"type": "int"}
+    }
+  },
+  "adventSetWallpaper": "Set as Wallpaper",
+  "adventPlayMiniGame": "Play today's mini-game",
+  "adventWallpaperComingSoon": "Wallpaper photos coming soon — add your Advent photography first.",
+  "adventMiniGameComingSoon": "Mini-games are coming in a future update!",
+  "adventShareText": "Day {day} of my Advent Calendar countdown to Christmas! 🎄🎁",
+  "@adventShareText": {
+    "placeholders": {
+      "day": {"type": "int"}
+    }
+  },
+  "adventTreeDaysUntilChristmas": "{days} {days, plural, one{day} other{days}} until Christmas",
+  "@adventTreeDaysUntilChristmas": {
+    "placeholders": {
+      "days": {"type": "int"}
+    }
+  },
+  "adventTreeDoorOpenToday": "Door {day} is open",
+  "@adventTreeDoorOpenToday": {
+    "placeholders": {
+      "day": {"type": "int"}
+    }
+  },
+
+  "merryChristmas": "Merry Christmas!",
+  "merryChristmasSubtitle": "Wishing you a joyful day. See you next year!",
+
+  "musicTitle": "Christmas Music",
+  "musicLoadError": "Couldn't load the playlist. Check your connection and try again.",
+  "musicEmptyPlaylist": "No playlist configured yet.\nAdd your hosted MP3s + playlist JSON URL in RemoteConfig.",
+  "musicNothingPlaying": "Nothing playing",
+
+  "wishlistTitle": "Christmas Prep List",
+  "wishlistSortedProgress": "{bought}/{total} done",
+  "@wishlistSortedProgress": {
+    "placeholders": {
+      "bought": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "wishlistFilterAll": "All",
+  "wishlistEmptyNone": "Nothing here yet — tap + to add a gift, task, or reminder 🎄",
+  "wishlistEmptyFiltered": "Nothing matches this filter",
+  "wishlistEditGift": "Edit item",
+  "wishlistAddGift": "Add to Prep List",
+  "wishlistFieldRecipient": "Recipient",
+  "wishlistFieldGiftName": "Gift",
+  "wishlistFieldPrice": "Price (optional)",
+  "wishlistFieldPriceInvalid": "Enter a valid price",
+  "wishlistFieldLink": "Link (optional)",
+  "prepFieldTitle": "Task",
+  "prepFieldNotes": "Notes (optional)",
+  "prepCategoryGifts": "Gifts",
+  "prepCategoryShopping": "Shopping",
+  "prepCategoryBaking": "Baking",
+  "prepCategoryDecoration": "Decoration",
+  "prepCategoryCards": "Cards",
+  "prepCategoryPhotos": "Photos",
+
+  "personalizationTitle": "Personalization",
+  "personalizationBackgroundScene": "Background scene",
+  "personalizationBackgroundFootnote": "Full illustrated scenes are coming soon — for now each choice tints the night sky.",
+  "personalizationColorTheme": "Countdown color theme",
+  "personalizationDisplayStyle": "Countdown display style",
+  "personalizationSnowDensity": "Snow density",
+  "personalizationReduceMotionSection": "Reduce motion / battery saver",
+  "personalizationPauseAnimation": "Pause background animation",
+  "personalizationPauseAnimationSubtitle": "Freezes snow and twinkle lights on their first frame",
+  "sceneSantaReindeer": "🎅 Santa & Reindeer",
+  "sceneDecoratedTree": "🎄 Decorated Tree",
+  "sceneFireplace": "🔥 Fireplace",
+  "sceneSnowman": "⛄ Snowman",
+  "sceneSnowyLandscape": "🏔️ Snowy Landscape",
+  "sceneAurora": "🌌 Aurora",
+  "styleModern": "Modern",
+  "styleClassic": "Classic",
+  "styleMinimal": "Minimal",
+  "styleFestive": "Festive",
+  "densityOff": "Off",
+  "densityLight": "Light",
+  "densityMedium": "Medium",
+  "densityHeavy": "Heavy",
+
+  "widgetsGalleryTitle": "Home Screen Widgets",
+  "widgetsSectionDesigns": "Widget designs",
+  "widgetsSectionDesignsSubtitle": "Pick a size when you add the widget from your home screen. All sizes stay in sync automatically.",
+  "widgetsHowToAddTitle": "How to add it manually",
+  "widgetsStep1Title": "Long-press your home screen",
+  "widgetsStep1Desc": "Touch and hold any empty area until the icons start to jiggle or a menu appears.",
+  "widgetsStep2Title": "Tap \"Widgets\" (or the + button)",
+  "widgetsStep2Desc": "Look for Christmas Countdown in the list of available widgets.",
+  "widgetsStep3Title": "Choose a size and place it",
+  "widgetsStep3Desc": "Drag the widget onto your home screen, then tap outside it to finish.",
+  "widgetsAdLoading": "Loading your reward ad — try again in a moment.",
+  "widgetsWatchAdButton": "Watch ad to add widget",
+  "widgetsSeeHowButton": "See how to add it below",
+  "widgetNotConfigured": "Open the app to set up your countdown",
+  "widgetSkinTreeName": "Christmas Tree",
+  "widgetSkinWreathName": "Wreath & Candles",
+  "widgetSkinSnowmanName": "Festive Snowman",
+  "widgetSkinSleighName": "Santa's Sleigh",
+  "widgetSkinGingerbreadName": "Gingerbread House",
+  "widgetSkinAuroraName": "Night Aurora",
+  "widgetSkinTreeTagline": "Light, peace, and home",
+  "widgetSkinWreathTagline": "Warmth in every corner",
+  "widgetSkinSnowmanTagline": "Hot cocoa & laughter",
+  "widgetSkinSleighTagline": "The North Pole is getting ready",
+  "widgetSkinGingerbreadTagline": "Cinnamon, honey, happiness",
+  "widgetSkinAuroraTagline": "Magic under the stars",
+  "widgetSizeSmallLabel": "Small (2x2)",
+  "widgetSizeWideLabel": "Wide (4x2)",
+  "widgetsPreviewDaysToGo": "days to go",
+  "widgetsPreviewDaysHours": "days, {hours} hrs",
+  "@widgetsPreviewDaysHours": {
+    "placeholders": {
+      "hours": {"type": "int"}
+    }
+  },
+
+  "settingsTitle": "Settings",
+  "shareLabel": "Share",
+  "saveLabel": "Save",
+  "formFieldRequired": "Required",
+
+  "comingSoon": "{title} — coming soon",
+  "@comingSoon": {
+    "placeholders": {
+      "title": {"type": "String"}
+    }
+  },
+
+  "navCountdown": "Countdown",
+  "navAdvent": "Advent",
+  "navMusic": "Music",
+  "navWishlist": "Prep List",
+
+  "onboardingReminderTitle": "When should we remind you?",
+  "onboardingReminderSubtitle": "We'll send one gentle nudge a day in December so you never miss opening today's advent door.",
+  "onboardingContinue": "Continue",
+  "onboardingNotifTitle": "Stay in the loop",
+  "onboardingNotifSubtitle": "Turn on notifications to get that daily advent reminder. You can change this anytime in Settings.",
+  "onboardingAllow": "Allow notifications",
+  "onboardingSkip": "Not now",
+
+  "settingsSectionLanguage": "Language",
+  "settingsLanguageSystemDefault": "System default",
+  "settingsSectionNotifications": "Notifications",
+  "settingsAdventReminderTitle": "Advent door reminder",
+  "settingsAdventReminderSubtitle": "One notification a day during December",
+  "settingsReminderTimeLabel": "Reminder time",
+  "settingsSectionSound": "Sound",
+  "settingsSoundToggleTitle": "App sounds",
+  "settingsSoundToggleSubtitle": "Chimes and celebration sounds across the app",
+  "settingsSectionAppearance": "Appearance",
+  "settingsAppearanceSubtitle": "Background scene, colors, snow density and more",
+  "settingsSectionWidgets": "Home screen widgets",
+  "settingsWidgetsSubtitle": "Browse and add the countdown widget to your home screen",
+  "settingsSectionAbout": "About",
+  "settingsVersionLabel": "Version",
+  "settingsRateApp": "Rate this app",
+  "countdownShareText": "{days, plural, one{{days} day} other{{days} days}} until {label}! 🎄 #ChristmasCountdown",
+  "@countdownShareText": {
+    "placeholders": {
+      "days": {"type": "int"},
+      "label": {"type": "String"}
+    }
+  },
+  "shareDownloadCta": "Try it yourself: {url}",
+  "@shareDownloadCta": {
+    "placeholders": {
+      "url": {"type": "String"}
+    }
+  },
+  "settingsShareApp": "Share this app",
+  "settingsShareAppMessage": "Counting down to Christmas {year} with this app 🎄 https://play.google.com/store/apps/details?id={packageName}",
+  "@settingsShareAppMessage": {
+    "placeholders": {
+      "year": {"type": "int"},
+      "packageName": {"type": "String"}
+    }
+  },
+  "settingsPrivacyPolicy": "Privacy policy",
+  "settingsTermsOfService": "Terms of service",
+  "settingsContactSupport": "Contact support"
+}

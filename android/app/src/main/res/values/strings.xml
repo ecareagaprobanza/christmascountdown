@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Christmas Countdown</string>
+    <string name="countdown_widget_label">Christmas Countdown — Árbol de Navidad</string>
+    <string name="countdown_widget_label_wide">Christmas Countdown — Árbol de Navidad (Wide)</string>
+    <string name="countdown_widget_label_dark">Christmas Countdown — Corona &amp; Velas</string>
+    <string name="countdown_widget_label_aurora">Christmas Countdown — Aurora Nocturna</string>
+    <string name="countdown_widget_label_snowman">Christmas Countdown — Muñeco de Nieve</string>
+    <string name="countdown_widget_label_sleigh">Christmas Countdown — Trineo de Santa</string>
+    <string name="countdown_widget_label_gingerbread">Christmas Countdown — Casa de Jengibre</string>
+</resources>

@@ -1,0 +1,209 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- For HomeWidget.scheduleWidgetUpdates: re-arms alarms after a reboot
+         (see HomeWidgetScheduledUpdateReceiver below). -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- For the advent-door daily reminder (see NotificationService). -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- For the background music playback service (audio_service /
+         just_audio_background) — lock-screen/notification controls while
+         the app isn't in the foreground. -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <application
+        android:label="@string/app_name"
+        android:name="${applicationName}"
+        android:icon="@mipmap/ic_launcher"
+        android:networkSecurityConfig="@xml/network_security_config">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:taskAffinity=""
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+            <!-- Specifies an Android theme to apply to this Activity as soon as
+                 the Android process has started. This theme is visible to the user
+                 while the Flutter UI initializes. After that, this theme continues
+                 to determine the Window background behind the Flutter UI. -->
+            <meta-data
+              android:name="io.flutter.embedding.android.NormalTheme"
+              android:resource="@style/NormalTheme"
+              />
+            <!-- The app has no deep-link routes at all (go_router only knows
+                 its own named routes) — but Flutter enables deep-link
+                 handling by default, so any Intent with a non-empty `data`
+                 URI gets forwarded to go_router as the initial route.
+                 Glance widget clicks are affected: for a click action whose
+                 own Intent has no `data`, Glance auto-stamps a synthetic
+                 `glance-action:/CALLBACK?...` URI onto it (internal
+                 bookkeeping so Android doesn't dedupe the PendingIntent),
+                 and without this flag that URI would reach go_router and
+                 crash with "no routes for location: glance-action:...".
+                 Disabling deep-link handling makes every widget-tap launch
+                 land on `/` like a normal cold start. -->
+            <meta-data
+              android:name="flutter_deeplinking_enabled"
+              android:value="false"
+              />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <!-- Don't delete the meta-data below.
+             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+
+        <!-- Real AdMob App ID (safe to use even while AdConfig.useTestAds
+             is true — Google's test ad UNIT ids always serve test
+             creatives regardless of which App ID requests them; the App ID
+             alone doesn't switch anything to production). See
+             lib/shared/services/ads/ad_config.dart for the ad unit IDs
+             themselves, which stay gated behind useTestAds separately. -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-7420030385010681~6974989885" />
+
+        <!-- Home screen countdown widget (Glance). Registered twice
+             (small/wide) purely so the OS "add widget" picker offers two
+             differently-sized entries — both share the exact same
+             CountdownGlanceWidget composable, which already renders
+             responsively; see countdown_widget_info*.xml for details.
+             Deliberately no taller variant (large/square) — those left
+             the widget already at full device width once placed, with no
+             room for the OS to offer a horizontal resize handle. -->
+        <receiver
+            android:name=".widget.CountdownGlanceWidgetReceiver"
+            android:exported="false"
+            android:label="@string/countdown_widget_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/countdown_widget_info" />
+        </receiver>
+        <receiver
+            android:name=".widget.CountdownGlanceWidgetReceiverWide"
+            android:exported="false"
+            android:label="@string/countdown_widget_label_wide">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/countdown_widget_info_wide" />
+        </receiver>
+        <!-- Second widget design (always the dark/maroon banner) — see
+             CountdownGlanceWidgetDark. -->
+        <receiver
+            android:name=".widget.CountdownGlanceWidgetReceiverDark"
+            android:exported="false"
+            android:label="@string/countdown_widget_label_dark">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/countdown_widget_info_dark" />
+        </receiver>
+        <!-- Aurora Nocturna — see CountdownGlanceWidgetAurora. -->
+        <receiver
+            android:name=".widget.CountdownGlanceWidgetReceiverAurora"
+            android:exported="false"
+            android:label="@string/countdown_widget_label_aurora">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/countdown_widget_info_aurora" />
+        </receiver>
+        <!-- Muñeco de Nieve Festivo — see CountdownGlanceWidgetSnowman. -->
+        <receiver
+            android:name=".widget.CountdownGlanceWidgetReceiverSnowman"
+            android:exported="false"
+            android:label="@string/countdown_widget_label_snowman">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/countdown_widget_info_snowman" />
+        </receiver>
+        <!-- Trineo de Santa — see CountdownGlanceWidgetSleigh. -->
+        <receiver
+            android:name=".widget.CountdownGlanceWidgetReceiverSleigh"
+            android:exported="false"
+            android:label="@string/countdown_widget_label_sleigh">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/countdown_widget_info_sleigh" />
+        </receiver>
+        <!-- Casa de Jengibre — see CountdownGlanceWidgetGingerbread. -->
+        <receiver
+            android:name=".widget.CountdownGlanceWidgetReceiverGingerbread"
+            android:exported="false"
+            android:label="@string/countdown_widget_label_gingerbread">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/countdown_widget_info_gingerbread" />
+        </receiver>
+
+        <!-- Required by HomeWidget.scheduleWidgetUpdates (see home_widget_service.dart):
+             receives the alarms that trigger a widget refresh, and re-arms them after a
+             reboot or app update. Not exported; the actions it listens for are protected
+             system broadcasts delivered regardless. -->
+        <receiver
+            android:name="es.antonborri.home_widget.HomeWidgetScheduledUpdateReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- just_audio_background / audio_service: the actual media
+             playback service (foreground, so playback survives the app
+             going to the background) and its lock-screen/headset media
+             button receiver. -->
+        <service
+            android:name="com.ryanheise.audioservice.AudioService"
+            android:foregroundServiceType="mediaPlayback"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.media.browse.MediaBrowserService" />
+            </intent-filter>
+        </service>
+        <receiver
+            android:name="com.ryanheise.audioservice.MediaButtonReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MEDIA_BUTTON" />
+            </intent-filter>
+        </receiver>
+    </application>
+    <!-- Required to query activities that can process text, see:
+         https://developer.android.com/training/package-visibility and
+         https://developer.android.com/reference/android/content/Intent#ACTION_PROCESS_TEXT.
+
+         In particular, this is used by the Flutter engine in io.flutter.plugin.text.ProcessTextPlugin. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.PROCESS_TEXT"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+    </queries>
+</manifest>

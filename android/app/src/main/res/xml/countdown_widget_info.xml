@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Small (2x2) widget-picker entry. CountdownGlanceWidget itself renders
+  responsively off `LocalSize.current` (see SizeMode.Responsive in that
+  file), so this and its sibling info file (countdown_widget_info_wide.xml)
+  both point at the SAME receiver-per-file/Glance-widget-class pairing —
+  they exist purely to give the OS "add widget" picker two differently
+  shaped/sized entries to choose from instead of just one, since Android
+  only offers picker-time size choices through separate provider
+  registrations, not through resizeMode alone. Whichever one is placed can
+  still be freely resized afterwards across the shared maxResizeWidth/
+  Height range below. Deliberately no taller entry (portrait, or a large/
+  square landscape one) — the banner art is landscape, and a taller
+  breakpoint both stretches it oddly and leaves the widget at full device
+  width with no room left for the OS to offer a horizontal resize handle.
+-->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="110dp"
+    android:minHeight="110dp"
+    android:targetCellWidth="2"
+    android:targetCellHeight="2"
+    android:maxResizeWidth="400dp"
+    android:maxResizeHeight="200dp"
+    android:resizeMode="horizontal|vertical"
+    android:widgetCategory="home_screen"
+    android:previewImage="@drawable/widget_preview_tree"
+    android:initialLayout="@layout/countdown_widget_loading"
+    android:updatePeriodMillis="1800000"
+    android:description="@string/countdown_widget_label" />

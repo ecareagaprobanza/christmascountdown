@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Wide (4x2) widget-picker entry — see countdown_widget_info.xml for why
+  this exists as a separate file/receiver alongside the small variant.
+  Matches CountdownGlanceWidget's wide DpSize(280.dp, 110.dp) breakpoint.
+
+  minWidth is 280dp, not 250dp: `targetCellWidth` is only a hint some
+  launchers ignore — the "N x M" text actually shown in the picker is
+  computed by the launcher from minWidth/minHeight using its own
+  column-size math, and 250dp landed right on that launcher's 3-vs-4
+  column boundary (rounding down to "3 x 2" instead of the intended
+  "4 x 2"). 280dp sits safely inside the 4-column bucket. maxResizeWidth
+  is bumped to 400dp too, so there's real headroom to drag it wider
+  afterwards instead of it starting out already near the resize ceiling.
+-->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="280dp"
+    android:minHeight="110dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="2"
+    android:maxResizeWidth="400dp"
+    android:maxResizeHeight="200dp"
+    android:resizeMode="horizontal|vertical"
+    android:widgetCategory="home_screen"
+    android:previewImage="@drawable/widget_preview_tree"
+    android:initialLayout="@layout/countdown_widget_loading"
+    android:updatePeriodMillis="1800000"
+    android:description="@string/countdown_widget_label_wide" />

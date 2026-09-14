@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "88951043966",
+    "project_id": "christmas-apps-b8c32",
+    "storage_bucket": "christmas-apps-b8c32.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:88951043966:android:663a540afa6cd156cb652f",
+        "android_client_info": {
+          "package_name": "com.tostoapps.christmas.countdown.christmascountdown"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeo8UHP2Iv1-t5-GA7Ez-6ZPN5yZAlWis"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:88951043966:android:a5a699ad070ce713cb652f",
+        "android_client_info": {
+          "package_name": "com.tostoapps.christmascountdown.christmascountdown2026"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeo8UHP2Iv1-t5-GA7Ez-6ZPN5yZAlWis"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Second widget DESIGN (not just another size) — always the dark/maroon
+  banner regardless of system theme (see CountdownGlanceWidgetDark).
+  Registered at the wide (4x2) footprint since that banner art is a wide
+  landscape illustration, but like the others it can be freely resized
+  afterwards. See countdown_widget_info_wide.xml for why minWidth is
+  280dp rather than the "obvious" 250dp.
+-->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="280dp"
+    android:minHeight="110dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="2"
+    android:maxResizeWidth="400dp"
+    android:maxResizeHeight="200dp"
+    android:resizeMode="horizontal|vertical"
+    android:widgetCategory="home_screen"
+    android:previewImage="@drawable/widget_preview_wreath"
+    android:initialLayout="@layout/countdown_widget_loading"
+    android:updatePeriodMillis="1800000"
+    android:description="@string/countdown_widget_label_dark" />
